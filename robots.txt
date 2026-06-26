@@ -1,0 +1,6 @@
+# robots.txt for Punjab Band
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://punjabband.vercel.app/sitemap.xml
